@@ -48,5 +48,3 @@
       organize the model description section. (2) write specific sections 
       that Stephen assigns, which will probably include parts of model 
       description and results
-
------ End forwarded message -----
