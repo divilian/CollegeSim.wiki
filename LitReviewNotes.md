@@ -21,7 +21,3 @@
     - Schuhmacher et al 2014: doesn't study race, but does model development
       of social network based on traits.
 
-Ghasem-Aghaee, N., & Oren, T. I. (2007). Cognitive complexity and dynamic
-personality in agent simulation. Computers in Human Behavior, 23(6),
-2983–2997. doi:http://dx.doi.org/10.1016/j.chb.2006.08.012
-- 
