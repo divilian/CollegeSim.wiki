@@ -1,9 +1,66 @@
 
+# The domain
+
+## Abstractly
+
+### What we *are* studying:
+
 "an **evolving social network** (with **groups**) in the presence of many
 **mutually influential traits** together with one **immutable trait of
 interest**"
 
-* Do we consider groups?
-* Do we consider personality drift?
+### What we are *not* studying:
+
+* social networks where the friendships are fixed
+* individuals with no attributes other than the trait of interest
+* individuals with fixed attribute values
+
+## Concretely
+
+### What we *are* studying:
+
+"racial segregation **within** a university as measured by **social ties**,
+and how **policies** like initial conditions (freshman O-group or dorm
+assignments) might influence it."
+
+### What we are *not* studying:
+
+* racial segregation in other contexts (residential neighborhoods, *e.g.*)
+* inter-university racial segregation
+* individuals with no attributes other than race
+* static individuals who cannot change personalities/preferences over time
+
+---
+
+# The research question
+
+Consider an evolving social network where individuals have many mutually
+influential traits, one immutable trait of interest, and a general preference
+for homophily. Individuals encounter each other at random, and form both
+dyadic and group relationships. Is the community's evolving segregation (with
+respect to the immutable trait) appreciably affected by any of the following?
+
+1. Initial condition: Forcing the initial dyadic contacts between individuals
+   to be integrated
+2. Initial condition: Creating integrated groups that each individual is
+   initially a part of
+3. Ongoing condition: Mandating regular contact with a specific integrated
+   group
+4. Ongoing condition: Regularly forcing encounters with different-race
+   individuals
+
+If so, how extreme do these effects have to be to make an appreciable
+difference?
+
+---
+
+# Open questions
+
+* Complexity
+  1. groups
+  1. friendship decay
+  1. encounter
+  1. personality drift
+
 
 
