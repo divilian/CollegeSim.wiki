@@ -37,7 +37,7 @@ assignments) might influence it."
 Consider an evolving social network where individuals have many mutually
 influential traits, one immutable trait of interest, and a general preference
 for homophily. Individuals encounter each other at random, and form both
-dyadic and group relationships. Is the community's evolving segregation (with
+dyadic and group relationships. Is the community's level of segregation (with
 respect to the immutable trait) appreciably affected by any of the following?
 
 1. Initial condition: Forcing the initial dyadic contacts between individuals
@@ -52,15 +52,22 @@ respect to the immutable trait) appreciably affected by any of the following?
 If so, how extreme do these effects have to be to make an appreciable
 difference?
 
+(Note that level of segregation is the only dependent variable mentioned
+above. Are metrics like "number/rate of dropouts" actually just simple
+consequences of that one dependent variable? Or do we need to consider and
+measure them separately?)
+
 ---
 
 # Open questions
 
-* Complexity
+* Complexity in the model. Let's consider carefully which of the following we
+  actually want, and which are cluttering the picture and can be removed:
   1. groups
   1. friendship decay
-  1. encounter
+  1. algorithm for who an individual encounters
   1. personality drift
+  1. individuals dropping out of school
 
 
 
