@@ -25,7 +25,7 @@
       format is simple and elegant and easily analyzable
     - mbrown7's role: sanity check Stephen's changes as per above
 
-4. Define i.v.'s and d.v.'s (by Feb. 28)
+4. Define [[i.v.'s and d.v.'s|Variables]] (by Feb. 28)
     - define independent variables, and their numeric ranges for
       parameter sweeps
     - define dependent variables
