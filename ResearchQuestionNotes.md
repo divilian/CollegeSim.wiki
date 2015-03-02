@@ -63,11 +63,14 @@ measure them separately?)
 
 * Complexity in the model. Let's consider carefully which of the following we
   actually want, and which are cluttering the picture and can be removed:
-  1. groups
-  1. friendship decay
-  1. algorithm for who an individual encounters
-  1. personality drift
-  1. individuals dropping out of school
+  1. **groups**
+  1. ~~friendship decay~~ (for now, just accrue; in only four years, maybe
+     it's not important for agents to rotate out old friends)
+  1. **algorithm for who an individual encounters**
+  1. personality drift (?) [[Stephen's thoughts|ThoughtsOnDrift]]
+  1. ~~individuals dropping out of school~~ (really just a function of
+     segregation, which we can measure in other ways without introducing a
+"leakage effect")
 
 
 
