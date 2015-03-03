@@ -71,6 +71,7 @@ measure them separately?)
   1. ~~individuals dropping out of school~~ (really just a function of
      segregation, which we can measure in other ways without introducing a
 "leakage effect")
+  1. extroversion (?)
 
 
 
