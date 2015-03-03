@@ -48,6 +48,8 @@
 3. _(How to implement: Ongoing condition: Mandating regular contact with a specific integrated group ?)_
 4. _(How to implement: Ongoing condition: Regularly forcing encounters with different-race individuals ?)_
 
+----
+
 # Dependent variables
 1. Degree of segregation:
     1. Index of dissimilarity (counted among groups? if this applies)
