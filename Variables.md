@@ -40,7 +40,7 @@
       from Group.java, or are there other things that affect this?)
 
 
-## Alternate code paths to include/exclude
+## Policies (alternate code paths to include/exclude)
 1. "Orientation groups": when turned on, all incoming freshmen are made
    mandatory members of a mixed-race group.
 1. "Biracial freshman dorm rooms": when turned on, all incoming freshmen
