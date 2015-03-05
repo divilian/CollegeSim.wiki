@@ -36,8 +36,7 @@
 1. "Drift rate"; _i.e._, the aggressiveness with which personality traits will
    be influenced by friends (and groups?). If set to 0, we have static
    personalities.
-    * (Morgan: is this essentially LIKELIHOOD_OF_RANDOMLY_CHANGING_ATTRIBUTE
-      from Group.java, or are there other things that affect this?)
+    * Stephen: Rate is 0 (we don't allow drift) or "some value" based on randomness and LIKELIHOOD_OF_RANDOMLY_CHANGING_ATTRIBUTE. If we decide by these two things that we will indeed have drift, then the rate is determine by a constant (currently 1/5 in one case and 1/52 - possibly a typo - in the other) multiplied by the LIKELIHOOD variable mentioned above, and then multiplied by the difference between the individual's attribute and the mean value for the attribute in that group.
 
 
 ## Policies (alternate code paths to include/exclude)
