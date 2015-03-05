@@ -77,6 +77,7 @@ measure them separately?)
      segregation, which we can measure in other ways without introducing a
 "leakage effect")
   1. ~~extroversion~~ _(Morgan: Extroversion is a measure of how much a person "needs" friendships. Someone who is particularly extroverted needs more friendships to feel content. This really has to do with attrition more than segregation, so if we are ditching attrition then I believe this variable becomes useless.)_
-
+  1. constant vs. dependent vs. independent attributes. Do we want all three
+     of these?
 
 
