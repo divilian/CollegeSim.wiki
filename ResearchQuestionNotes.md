@@ -52,6 +52,11 @@ respect to the immutable trait) appreciably affected by any of the following?
 If so, how extreme do these effects have to be to make an appreciable
 difference?
 
+Additionally:
+
+A. What effect does the ability to _adapt_ one's personality/preferences to
+one's friends have on this?
+
 (Note that level of segregation is the only dependent variable mentioned
 above. Are metrics like "number/rate of dropouts" actually just simple
 consequences of that one dependent variable? Or do we need to consider and
@@ -71,7 +76,7 @@ measure them separately?)
   1. ~~individuals dropping out of school~~ (really just a function of
      segregation, which we can measure in other ways without introducing a
 "leakage effect")
-  1. extroversion (?)
+  1. ~~extroversion~~ _(Morgan: Extroversion is a measure of how much a person "needs" friendships. Someone who is particularly extroverted needs more friendships to feel content. This really has to do with attrition more than segregation, so if we are ditching attrition then I believe this variable becomes useless.)_
 
 
 
