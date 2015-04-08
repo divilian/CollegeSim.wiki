@@ -12,3 +12,4 @@ Attributes
 
 Tickle/Decay
 * Right now, although you encounter people from your _groups_ more often than the population at large, you don't encounter your _friends_ more often. That leads to quickly changing friendships, and (probably) O-groups being ineffectual.
+* What happens when decay threshold is increased? Let's measure "friend turnover" and see its effect.
