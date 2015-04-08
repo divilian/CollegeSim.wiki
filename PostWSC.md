@@ -6,8 +6,9 @@ Measuring segregation
 * Think hard about and interpret the "location shift of the beta distro"
 ** Plot the two distros on top of each other and see if they look different.
 
-"Drift"
-* Measure personality drift! Test parameter sensitivity!
+Attributes
+* **Measure personality drift! Test parameter sensitivity!**
+* Preferences vs. hobbies -- do they act any differently?
 
 Tickle/Decay
 * Right now, although you encounter people from your _groups_ more often than the population at large, you don't encounter your _friends_ more often. That leads to quickly changing friendships, and (probably) O-groups being ineffectual.
