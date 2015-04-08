@@ -7,4 +7,7 @@ Measuring segregation
 ** Plot the two distros on top of each other and see if they look different.
 
 "Drift"
-* Test this!
+* Test personality drift!
+
+Tickle/Decay
+* Right now, although you encounter people from your _groups_ more often than the population at large, you don't encounter your _friends_ more often. That leads to quickly changing friendships, and (probably) O-groups being ineffectual.
