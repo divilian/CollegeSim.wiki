@@ -4,7 +4,7 @@ O-groups
 
 Measuring segregation
 * Think hard about and interpret the "location shift of the beta distro"
-** Plot the two distros on top of each other and see if they look different.
+ * Plot the two distros on top of each other and see if they look different.
 
 Attributes
 * **Measure personality drift! Test parameter sensitivity!**
